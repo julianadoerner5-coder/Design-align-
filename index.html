@@ -3202,6 +3202,88 @@ border-color: #82977B;
     }
 }
 
+/* ALIGN PRINTABLE COLLECTION */
+
+.align-printables {
+    padding: 70px 0;
+    color: #252422;
+}
+
+.align-printables > .section-label {
+    text-align: center;
+    color: #82977B;
+    letter-spacing: 2px;
+}
+
+.align-printables > h3 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 46px);
+    margin: 18px 0;
+}
+
+.align-printables > p {
+    text-align: center;
+    color: #716b63;
+    line-height: 1.8;
+    max-width: 520px;
+    margin: 0 auto 55px;
+}
+
+.align-printable-category {
+    padding: 35px;
+    margin-bottom: 25px;
+    background: #f7f4ee;
+    border: 1px solid #e5e1db;
+}
+
+.align-printable-category h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin: 0 0 12px;
+}
+
+.align-printable-category p {
+    color: #716b63;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.align-bingo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.align-printables a {
+    display: block;
+    padding: 16px 18px;
+    color: #302820;
+    text-decoration: none;
+    border: 1px solid #ded8cf;
+    background: #fffdfa;
+    font-size: 13px;
+    letter-spacing: .5px;
+    transition: background .2s ease, color .2s ease;
+}
+
+.align-printables a:hover {
+    background: #82977B;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .align-bingo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .align-printable-category {
+        padding: 24px 18px;
+    }
+}
+
     </style>
 </head>
 
@@ -4118,6 +4200,58 @@ border-color: #82977B;
     </div>
 
 </div>
+    
+<!-- ALIGN PRINTABLE COLLECTION -->
+<div class="align-printables">
+
+    <div class="section-label">EXPLORE • DOWNLOAD • EXPERIENCE</div>
+    <h3>THE PRINTABLE COLLECTION</h3>
+    <p>
+        Your reminder to spend less time watching life
+        and more time experiencing it.
+    </p>
+
+    <div class="align-printable-category">
+        <h4>01 — MONTHLY BINGO</h4>
+        <p>12 months. 12 opportunities to make memories.</p>
+
+        <div class="align-bingo-grid">
+
+            <a href="January.pdf" target="_blank">January ↗</a>
+            <a href="February.pdf" target="_blank">February ↗</a>
+            <a href="March.pdf" target="_blank">March ↗</a>
+            <a href="April.pdf" target="_blank">April ↗</a>
+            <a href="May.pdf" target="_blank">May ↗</a>
+            <a href="June.pdf" target="_blank">June ↗</a>
+            <a href="July.pdf" target="_blank">July ↗</a>
+            <a href="August.pdf" target="_blank">August ↗</a>
+            <a href="September.pdf" target="_blank">September ↗</a>
+            <a href="October.pdf" target="_blank">October ↗</a>
+            <a href="November.pdf" target="_blank">November ↗</a>
+            <a href="December.pdf" target="_blank">December ↗</a>
+
+        </div>
+    </div>
+
+    <div class="align-printable-category">
+        <h4>02 — PERSONAL GROWTH</h4>
+        <p>Make space to reflect, grow, and celebrate progress.</p>
+        <a href="Yearly%20growth%20tracker.pdf" target="_blank">
+            YEARLY GROWTH TRACKER ↗
+        </a>
+    </div>
+
+    <div class="align-printable-category">
+        <h4>03 — KINDNESS</h4>
+        <p>Make a difference through 90 intentional acts of kindness.</p>
+        <a href="90%20Acts%20of%20Kindness.pdf" target="_blank">
+            90 ACTS OF KINDNESS ↗
+        </a>
+    </div>
+
+</div>
+<!-- END ALIGN PRINTABLE COLLECTION -->
+
 <!-- CHALLENGES -->
 
 <div class="challenges-overlay" id="challengesOverlay">
