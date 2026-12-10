@@ -3284,6 +3284,27 @@ border-color: #82977B;
     }
 }
 
+
+/* SIGNED-IN HOMEPAGE */
+
+.signed-in #experience,
+.signed-in #challenges,
+.signed-in #journal,
+.signed-in #mindset,
+.signed-in #goals,
+.signed-in #beyond {
+    display: none !important;
+}
+
+/* Keep only the printable collection visible
+   within the Experiences section */
+.signed-in .align-experiences-header,
+.signed-in .align-experiences-intro,
+.signed-in .align-experiences-collection {
+    display: none !important;
+}
+
+
     </style>
 </head>
 
@@ -4547,6 +4568,7 @@ async function loadAuthState() {
 
 
 
+
 function updateAccountButton() {
 
     const button =
@@ -4560,12 +4582,20 @@ function updateAccountButton() {
         }
     }
 
+    // Control the signed-in homepage
+    document.body.classList.toggle(
+        "signed-in",
+        !!currentUser
+    );
+
+    // Show MY DAY only when signed in
     const myDay = document.getElementById("myDay");
 
     if (myDay) {
         myDay.style.display = currentUser ? "block" : "none";
     }
 }
+
 
 
 supabaseClient.auth.onAuthStateChange((event, session) => {
