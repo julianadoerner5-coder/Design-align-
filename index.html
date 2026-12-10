@@ -3052,10 +3052,12 @@ border-color: #82977B;
     line-height: 1.8;
 }
 
+
 .my-day-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
 }
 
 .my-day-card {
@@ -3100,24 +3102,31 @@ border-color: #82977B;
 }
 
 .my-day-card-wide {
-    grid-column: 1 / -1;
-    min-height: 145px;
+    grid-column: auto;
+    min-height: 175px;
     background: #f0ede6;
 }
 
+
 @media (max-width: 600px) {
     .my-day {
-        padding: 65px 7%;
+        padding: 55px 7%;
     }
 
     .my-day-grid {
         grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .my-day-card {
+        min-height: 145px;
     }
 
     .my-day-card-wide {
         grid-column: auto;
     }
 }
+
 
 /* ================================
    ALIGN EXPERIENCES SECTION
