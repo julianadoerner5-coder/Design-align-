@@ -3256,11 +3256,20 @@ border-color: #82977B;
     text-decoration: none;
 }
 
-.align-bingo-preview iframe {
-    display: block;
+.align-bingo-preview {
+    position: relative;
     width: 100%;
     aspect-ratio: 8.5 / 11;
-    height: auto;
+    overflow: hidden;
+    background: #f7f4ee;
+}
+
+.align-bingo-preview iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     border: none;
     pointer-events: none;
 }
