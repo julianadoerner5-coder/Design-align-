@@ -2700,6 +2700,7 @@ border-color: #82977B;
 }
 
 
+
 /* ALIGN DAILY INSPIRATIONAL QUOTE */
 
 .align-daily-quote {
@@ -2707,25 +2708,33 @@ border-color: #82977B;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 15px;
-    min-height: 175px;
+    padding: 25px;
+    min-height: 250px;
+    max-width: 300px;
+    margin: 0 auto;
 }
 
 .align-daily-quote p {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(30px, 3.2vw, 42px);
-    line-height: 1.25;
+    font-size: clamp(38px, 4vw, 54px);
+    line-height: 1.2;
     color: #252422;
     margin: 0;
     font-weight: 500;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.035em;
 }
 
 @media (max-width: 600px) {
+    .align-daily-quote {
+        max-width: 100%;
+        min-height: 180px;
+    }
+
     .align-daily-quote p {
-        font-size: 30px;
+        font-size: 38px;
     }
 }
+
 
 
 
