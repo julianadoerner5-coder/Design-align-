@@ -3158,9 +3158,9 @@ border-color: #82977B;
 
 /* Keep only the printable collection visible
    within the Experiences section */
-.signed-in .align-experiences-header,
-.signed-in .align-experiences-intro,
-.signed-in .align-experiences-collection {
+.align-experiences-header,
+.align-experiences-intro,
+.align-experiences-collection {
     display: none !important;
 }
 
@@ -3240,9 +3240,9 @@ border-color: #82977B;
             they are beyond their sport.
         </p>
 
-        <a href="#experience" class="button">
-            START YOUR JOURNEY →
-        </a>
+        <a href="#experience" class="button" onclick="openSignup(); return false;">
+    START YOUR JOURNEY →
+</a>
     </div>
 
     <div class="hero-image"></div>
@@ -4675,7 +4675,13 @@ let authMode = "signin";
 function openAuth() {
     document.getElementById("authOverlay").classList.add("active");
 }
+function openSignup() {
+    if (authMode !== "signup") {
+        toggleAuthMode();
+    }
 
+    openAuth();
+}
 function closeAuth() {
     document.getElementById("authOverlay").classList.remove("active");
     document.getElementById("authMessage").textContent = "";
