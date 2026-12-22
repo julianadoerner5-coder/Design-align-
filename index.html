@@ -2586,58 +2586,97 @@ border-color: #82977B;
 }
 
 
-/* MY DAY */
+
+/* MY DAY — LUXURY EDITORIAL DESIGN */
 
 .my-day {
     background: var(--ivory);
-    padding: 85px 8%;
+    padding: 0 0 85px;
     border-bottom: 1px solid var(--gray);
 }
 
 .my-day-inner {
-    max-width: 1200px;
+    max-width: 1400px;
     margin: 0 auto;
 }
 
+/* EDITORIAL HERO */
+
+.my-day-hero {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 55px 6%;
+    margin-bottom: 22px;
+    background: #d8c9b7;
+}
+
+.my-day-hero-image {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(247,244,238,.98) 0%,
+            rgba(247,244,238,.88) 30%,
+            rgba(247,244,238,.2) 65%,
+            rgba(40,30,23,.12) 100%
+        ),
+        url('track-hero.jpg') center 55% / cover no-repeat;
+}
+
 .my-day-heading {
-    margin-bottom: 35px;
+    position: relative;
+    z-index: 1;
+    max-width: 570px;
+    margin: 0;
 }
 
 .my-day-heading .section-label {
-    margin-bottom: 12px;
+    font-size: 10px;
+    letter-spacing: .25em;
+    color: var(--espresso);
+    margin-bottom: 22px;
 }
 
 .my-day-heading h2 {
-    font-family: "DM Sans", sans-serif;
-    font-size: clamp(36px, 5vw, 52px);
-    font-weight: 700;
-    letter-spacing: -.04em;
-    line-height: 1;
-    color: var(--espresso);
-    margin-bottom: 15px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(76px, 10vw, 138px);
+    font-weight: 500;
+    letter-spacing: -.065em;
+    line-height: .9;
+    color: #302820;
+    margin-bottom: 25px;
 }
 
 .my-day-heading p {
-    max-width: 520px;
-    color: var(--taupe);
-    font-size: 14px;
-    line-height: 1.8;
+    max-width: 470px;
+    color: #40352c;
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: clamp(17px, 2vw, 25px);
+    line-height: 1.5;
 }
 
+/* DAILY CONTENT */
 
 .my-day-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
     align-items: stretch;
+    padding: 0 6%;
 }
 
 .my-day-card {
-    min-height: 175px;
-    padding: 28px;
-    background: #ffffff;
-    border: 1px solid var(--gray);
-    border-radius: 2px;
+    min-height: 300px;
+    padding: 35px 28px;
+    background: transparent;
+    border: none;
+    border-right: 1px solid #c9b8a5;
+    border-radius: 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -2646,58 +2685,120 @@ border-color: #82977B;
     color: var(--espresso);
     font-family: "DM Sans", sans-serif;
     cursor: pointer;
-    transition: border-color .25s ease, transform .25s ease;
+    transition: background .25s ease;
 }
 
 .my-day-card:hover {
-    border-color: var(--gold);
-    transform: translateY(-3px);
+    background: rgba(165,138,92,.07);
+    transform: none;
 }
 
 .my-day-number {
-    font-size: 9px;
-    letter-spacing: .17em;
+    font-size: 10px;
+    letter-spacing: .2em;
     color: var(--taupe);
 }
 
 .my-day-title {
-    font-size: 17px;
-    font-weight: 700;
-    letter-spacing: .04em;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(22px, 2.5vw, 32px);
+    font-weight: 500;
+    letter-spacing: -.025em;
 }
 
 .my-day-link {
-    font-size: 9px;
-    letter-spacing: .13em;
-    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: .15em;
+    color: #a58a5c;
     font-weight: 700;
 }
 
 .my-day-card-wide {
     grid-column: auto;
-    min-height: 175px;
-    background: #f0ede6;
+    min-height: 300px;
+    background: transparent;
 }
 
+/* DAILY QUOTE */
 
-@media (max-width: 600px) {
+.align-daily-quote {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px;
+    min-height: 300px;
+    max-width: none;
+    margin: 0;
+}
+
+.align-daily-quote p {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 3.2vw, 45px);
+    line-height: 1.25;
+    color: #302820;
+    margin: 0;
+    font-weight: 500;
+    letter-spacing: -.035em;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
     .my-day {
-        padding: 55px 7%;
+        padding-bottom: 50px;
+    }
+
+    .my-day-hero {
+        min-height: 360px;
+        padding: 35px 7%;
+    }
+
+    .my-day-heading h2 {
+        font-size: clamp(65px, 17vw, 95px);
+    }
+
+    .my-day-heading p {
+        font-size: 18px;
+    }
+
+    .my-day-hero-image {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(247,244,238,.95),
+                rgba(247,244,238,.65)
+            ),
+            url('track-hero.jpg') center / cover no-repeat;
     }
 
     .my-day-grid {
         grid-template-columns: 1fr;
-        gap: 12px;
+        padding: 0 7%;
     }
 
     .my-day-card {
-        min-height: 145px;
+        min-height: 150px;
+        padding: 25px 5px;
+        border-right: none;
+        border-bottom: 1px solid #c9b8a5;
     }
 
     .my-day-card-wide {
-        grid-column: auto;
+        min-height: 150px;
+    }
+
+    .align-daily-quote {
+        min-height: 190px;
+        padding: 25px 10px;
+    }
+
+    .align-daily-quote p {
+        font-size: 36px;
     }
 }
+
 
 
 
@@ -3149,40 +3250,67 @@ border-color: #82977B;
 </section>
 
 
+
 <!-- MY DAY -->
 <section class="my-day" id="myDay" style="display: none;">
     <div class="my-day-inner">
 
-        <div class="my-day-heading">
-            <div class="section-label">YOUR PERSONAL ALIGN SPACE</div>
-            <h2>MY DAY.</h2>
-            <p>A little space to stay connected to your goals, growth, and everyday progress.</p>
+        <!-- EDITORIAL HERO -->
+        <div class="my-day-hero">
+
+            <div class="my-day-heading">
+                <div class="section-label">
+                    YOUR PERSONAL ALIGN SPACE
                 </div>
 
-        <!-- DAILY INSPIRATIONAL QUOTE -->
+                <h2>MY DAY.</h2>
 
+                <p>
+                    A little space to stay connected to your goals,
+                    growth, and everyday progress.
+                </p>
+            </div>
+
+            <div class="my-day-hero-image"
+                 role="img"
+                 aria-label="Athletic track at golden hour">
+            </div>
+
+        </div>
+
+        <!-- DAILY CONTENT -->
         <div class="my-day-grid">
-            <button class="my-day-card" type="button" onclick="openChallenges()">
+
+            <button class="my-day-card" type="button"
+                    onclick="openChallenges()">
                 <span class="my-day-number">01 / GROW</span>
                 <span class="my-day-title">ACTIVE CHALLENGES</span>
-                <span class="my-day-link">CONTINUE YOUR PROGRESS →</span>
+                <span class="my-day-link">
+                    CONTINUE YOUR PROGRESS →
+                </span>
             </button>
 
-            <button class="my-day-card" type="button" onclick="openJournal()">
+            <button class="my-day-card" type="button"
+                    onclick="openJournal()">
                 <span class="my-day-number">02 / REFLECT</span>
                 <span class="my-day-title">DAILY JOURNAL</span>
-                <span class="my-day-link">MAKE SPACE TO REFLECT →</span>
+                <span class="my-day-link">
+                    MAKE SPACE TO REFLECT →
+                </span>
             </button>
-            
-<div class="align-daily-quote">
-            <p id="dailyQuote">
-                Become someone you're proud of, one small decision at a time.
-            </p>
-        </div>
+
+            <div class="align-daily-quote">
+                <p id="dailyQuote">
+                    Become someone you're proud of,
+                    one small decision at a time.
+                </p>
+            </div>
 
         </div>
+
     </div>
 </section>
+
 
 <!-- INTRO -->
 
