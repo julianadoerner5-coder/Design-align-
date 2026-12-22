@@ -5049,12 +5049,18 @@ async function loadLatestMindset() {
     }
 
     latest.innerHTML = `
-    <div>CONFIDENCE <strong>${data.confidence}/5</strong></div>
-    <div>ENERGY <strong>${data.energy}/5</strong></div>
-    <div>FOCUS <strong>${data.focus}/5</strong></div>
-    <div>PRESSURE <strong>${data.pressure}/5</strong></div>
-    <div>MINDSET <strong>${data.word || "—"}</strong></div>
+    <div>CONFIDENCE <strong class="latest-confidence"></strong></div>
+    <div>ENERGY <strong class="latest-energy"></strong></div>
+    <div>FOCUS <strong class="latest-focus"></strong></div>
+    <div>PRESSURE <strong class="latest-pressure"></strong></div>
+    <div>MINDSET <strong class="latest-word"></strong></div>
 `;
+
+latest.querySelector(".latest-confidence").textContent = `${data.confidence}/5`;
+latest.querySelector(".latest-energy").textContent = `${data.energy}/5`;
+latest.querySelector(".latest-focus").textContent = `${data.focus}/5`;
+latest.querySelector(".latest-pressure").textContent = `${data.pressure}/5`;
+latest.querySelector(".latest-word").textContent = data.word || "—";
 }
 async function loadMindsetHistory() {
 
